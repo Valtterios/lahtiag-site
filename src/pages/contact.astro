@@ -21,11 +21,11 @@ const { Content } = await render(entry);
 const BOARD: { role: string; name: string; user?: string }[] = [
   { role: 'Chairperson', name: 'Ádám Zsidákovits', user: 'adam.zsidakovits' },
   { role: 'Treasurer', name: 'Cristian-Mihai Radu', user: 'cristian.radu' },
-  { role: 'Event Lead', name: 'Denzenninj Enkhtaivan' },
+  { role: 'Event Lead', name: 'Denzenninj Enkhtaivan', user: 'denzenninj.enkhtaivan' },
   { role: 'Media/Marketing Lead', name: 'Hanna Tóth-Mogyorósi', user: 'hanna.toth-mogyorosi' },
-  { role: 'Tournament Lead', name: 'Hamza Sahqani' },
-  { role: 'Corporate Lead', name: 'Miklós Godó' },
-  { role: 'Community Manager', name: 'Ashraful Islam Alif' },
+  { role: 'Tournament Lead', name: 'Hamza Sahqani', user: 'hamza.sahqani' },
+  { role: 'Corporate Lead', name: 'Miklós Godó', user: 'miklos.godo' },
+  { role: 'Community Manager', name: 'Ashraful Islam Alif', user: 'ashraful.alif' },
 ];
 ---
 <Base title={entry.data.title} description={entry.data.description}>
